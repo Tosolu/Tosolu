@@ -32,16 +32,6 @@ I'm an engineer in Lagos, Nigeria. Most of my days go into the other side of AI 
   <img src="https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=7aa2f7" alt="JavaScript" />
 </p>
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tosolu&theme=tokyonight" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tosolu&theme=tokyonight" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Tosolu&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
 ## ✨ Highlights
 
 - 🧪 **120+ agentic coding tasks** submitted for Terminal Bench and Terminal Bench 2.0, each one validated with oracle and null runs
